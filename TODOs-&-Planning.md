@@ -1,5 +1,6 @@
 ## TODO 
 - Type checking
+- Symboltable
 - Code generation
 
 
