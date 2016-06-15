@@ -1,4 +1,4 @@
-Example Programs
+#Example Programs
 
 Example program: *hello.magma*
 ```
