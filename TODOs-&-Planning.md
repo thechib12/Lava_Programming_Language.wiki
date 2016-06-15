@@ -2,7 +2,8 @@
 - Type checking
 - Symboltable
 - Code generation
-
+- Control Flow Graph
+- Testing
 
 
 
