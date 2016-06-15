@@ -1,4 +1,4 @@
-### Copied from martijnbastiaan/sprockell
+#### Copied from martijnbastiaan/sprockell
 ## Quick examples
 ```haskell
 Const 5 RegA
