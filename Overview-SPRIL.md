@@ -51,8 +51,8 @@ The types mentioned in the table below can be used in the instructions above. Fo
 | Operator | Add         | Add                                                                                                |
 |          | Sub         | Subtract                                                                                           |
 |          | Mul         | Multiply                                                                                           |
-|          | Div         | Divide                                                                                             |
-|          | Mod         | Modulo                                                                                             |
+|          | Div*         | Divide                                                                                             |
+|          | Mod*         | Modulo                                                                                             |
 |          | Equal       | Equals                                                                                             |
 |          | NEq         | Not equals                                                                                         |
 |          | Gt          | Greater than                                                                                       |
