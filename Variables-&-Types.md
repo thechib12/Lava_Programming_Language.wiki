@@ -17,5 +17,4 @@ array | [] (empty array)
 
 ### Arrays (arrays)
 
-### Mines (Strings)
-Mines are an arrays of minerals (characters). ['m','i','n','e'] == "mine". Strings are immutable.
+### Mines (Strings)*
