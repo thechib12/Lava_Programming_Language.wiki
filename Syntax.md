@@ -7,10 +7,11 @@ chamber         | class
 temperature     | boolean
 rock            | int
 mineral         | char
-mine            | string
+
 hot             | true
 cold            | false
 []              | array
+mine*            | string
 pebble *         | double
 void (function only)            | void
 brock  *         | long
