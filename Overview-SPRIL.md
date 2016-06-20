@@ -46,7 +46,7 @@ The types mentioned in the table below can be used in the instructions above. Fo
 | MemAddr  | DirAddr Int    | Local or shared memory address `Int`                                                               |
 |          | IndAddr Reg   | Local or shared memory address stored at `Reg`                                                     |
 |          | ImmValue Int  | Immediate value 
-
+|
 | Target   | Abs Int     | Instruction `Int`                                                                                  |
 |          | Rel Int     | Current program counter *plus* `Int`                                                               |
 |          | Ind Reg     | Instruction number stored at `Reg`                                                                 |
