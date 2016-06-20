@@ -38,7 +38,7 @@ if you miss a reply by not waiting for an answer with `Receive` the message is l
 
 
 # Types
-The types mentioned in the table below can be used in the instructions above. For example, 'MemAddr' can either expand to 'Addr Int' or 'Deref Reg' (which can further expand to `Addr 3` or `Deref RegB`).
+The types mentioned in the table below can be used in the instructions above. For example, 'MemAddr' can either expand to 'DirAddr Int', 'IndAddr Reg' or 'ImmValue Int' (which can further expand to `DirAddr 3`, `IndAddr RegB` or `ImmValue 4`).
 
 | Type     | Resolves to | Description                                                                                        |
 |----------|-------------|----------------------------------------------------------------------------------------------------|
