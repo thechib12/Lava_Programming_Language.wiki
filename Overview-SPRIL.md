@@ -43,16 +43,16 @@ The types mentioned in the table below can be used in the instructions above. Fo
 | Type     | Resolves to | Description                                                                                        |
 |----------|-------------|----------------------------------------------------------------------------------------------------|
 | Reg      | *Register*  | [Architecture#Registers](https://github.com/martijnbastiaan/sprockell/wiki/architecture#registers) |
-| MemAddr  | Addr Int    | Local or shared memory address `Int`                                                               |
-|          | Deref Reg   | Local or shared memory address stored at `Reg`                                                     |
+| MemAddr  | DirAddr Int    | Local or shared memory address `Int`                                                               |
+|          | IndAddr Reg   | Local or shared memory address stored at `Reg`                                                     |
+|          | ImmValue Int  | Immediate value 
+|
 | Target   | Abs Int     | Instruction `Int`                                                                                  |
 |          | Rel Int     | Current program counter *plus* `Int`                                                               |
 |          | Ind Reg     | Instruction number stored at `Reg`                                                                 |
 | Operator | Add         | Add                                                                                                |
 |          | Sub         | Subtract                                                                                           |
-|          | Mul         | Multiply                                                                                           |
-|          | Div*         | Divide                                                                                             |
-|          | Mod*         | Modulo                                                                                             |
+|          | Mul         | Multiply                                                                                           |                                                                                        |
 |          | Equal       | Equals                                                                                             |
 |          | NEq         | Not equals                                                                                         |
 |          | Gt          | Greater than                                                                                       |
