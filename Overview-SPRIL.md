@@ -1,7 +1,7 @@
 #### Copied from martijnbastiaan/sprockell
 ## Quick examples
 ```haskell
-Const 5 RegA
+Load (ImmValue 5) RegA
 Compute Add RegA RegB RegC
 Write RegA (Addr 0xFF)
 Branch RegA (Rel 1)
