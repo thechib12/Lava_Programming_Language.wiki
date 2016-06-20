@@ -12,7 +12,6 @@ Local instructions act on the local memory and registers only.
 
 | Instruction | a1       | a2      | a3  | a4  | Description                                    |
 |-------------|----------|---------|-----|-----|------------------------------------------------|
-| Const       | Int      | Reg     |     |     | Store value `a1` at `a2`                       |
 | Compute     | Operator | Reg     | Reg | Reg | Store result of operator on `a2`, `a3` in `a4` |
 | Load        | MemAddr  | Reg     |     |     | Load from address `a1`, store at `a2`          |
 | Store       | Reg      | MemAddr |     |     | Store `a1` at `a2`                             |
