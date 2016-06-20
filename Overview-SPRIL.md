@@ -24,7 +24,7 @@ Local instructions act on the local memory and registers only.
 
 ## System instructions
 System instructions communicate with the external system (or shared memory). `Read` 
-sends a request, but does not wait for the system to reply. Note that you can use this to issue multiple
+sends a request, but does not wait for the system to reply. For ReadInstr, WriteInstr, TestAndSet: address only as DirAddr, IndAddr; not as ImmValue. Note that you can use this to issue multiple
 requests, and wait for their replies later on. Do keep in mind that inputs are non-buffered. That is,
 if you miss a reply by not waiting for an answer with `Receive` the message is lost forever.
 
