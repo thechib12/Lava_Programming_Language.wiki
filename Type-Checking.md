@@ -3,3 +3,6 @@
 ## Declaration
 
 ## Return statement 
+
+# Arrays
+
