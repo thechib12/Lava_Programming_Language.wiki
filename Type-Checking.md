@@ -1,3 +1,10 @@
+# Integer
+
+# Boolean
+
+# Char
+
+
 # Functions
 
 ## Declaration
