@@ -2,9 +2,9 @@
 ## Quick examples
 ```haskell
 Load (ImmValue 5) RegA
-Compute Add RegA RegB RegC
-Write RegA (Addr 0xFF)
-Branch RegA (Rel 1)
+Compute Add 1 2 3
+Write 1 (Addr 0xFF)
+Branch 1 (Rel 1)
 ```
 
 ## Local instructions
