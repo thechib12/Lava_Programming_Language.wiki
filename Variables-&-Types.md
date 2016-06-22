@@ -1,5 +1,6 @@
 ## Variables
 At variable declaration, if not initialized, the default value of the type will be used.
+variables cannot be newly declared at a deeper scope level.
 
 Type | Default Value
 ---- | ------
