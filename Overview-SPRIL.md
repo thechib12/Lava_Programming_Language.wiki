@@ -33,7 +33,7 @@ if you miss a reply by not waiting for an answer with `Receive` the message is l
 | ReadInstr        | MemAddr |         | Send request to shared memory to fetch `a1`                                                    |
 | Receive     | Reg     |         | Block and wait for a message to arrive (from system / shared memory). Store the result in `a1` |
 | WriteInstr       | Reg     | MemAddr | Write `a1` to shared memory `a2`                       |
-| TestAndSet  | MemAddr |         | If the rightmost bit of `a1` is a one, do nothing and return zero. If it was a zero, write the integer one to the memory address and return one. |
+| TestAndSet  | MemAddr |         | If `a1` is a one, do nothing and return zero. If it was a zero, write the integer one to the memory address and return one. |
 
 
 # Types
